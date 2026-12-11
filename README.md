@@ -24,4 +24,4 @@ A real-time Computer Vision desktop application that translates Catalan Sign Lan
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/[YourUsername]/[RepoName].git
+git clone https://github.com/perepages/tdr-signes.git
